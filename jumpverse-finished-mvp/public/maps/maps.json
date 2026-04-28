@@ -1,0 +1,167 @@
+{
+  "Cloud Climb": {
+    "spawn": [
+      0,
+      1,
+      0
+    ],
+    "platforms": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 9,
+        "h": 1,
+        "d": 9,
+        "checkpoint": true
+      },
+      {
+        "x": 0,
+        "y": 1.5,
+        "z": -11,
+        "w": 6,
+        "h": 1,
+        "d": 6,
+        "checkpoint": true
+      },
+      {
+        "x": 6,
+        "y": 3.1,
+        "z": -21,
+        "w": 5,
+        "h": 1,
+        "d": 5,
+        "checkpoint": true
+      },
+      {
+        "x": -5,
+        "y": 4.8,
+        "z": -31,
+        "w": 5,
+        "h": 1,
+        "d": 5,
+        "checkpoint": true
+      },
+      {
+        "x": 0,
+        "y": 6.6,
+        "z": -43,
+        "w": 8,
+        "h": 1,
+        "d": 8,
+        "checkpoint": true,
+        "finish": true
+      }
+    ]
+  },
+  "Neon Rooftops": {
+    "spawn": [
+      0,
+      1,
+      0
+    ],
+    "platforms": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 10,
+        "h": 1,
+        "d": 10,
+        "checkpoint": true
+      },
+      {
+        "x": 10,
+        "y": 1.8,
+        "z": -9,
+        "w": 5,
+        "h": 1,
+        "d": 5,
+        "checkpoint": true
+      },
+      {
+        "x": -8,
+        "y": 3.8,
+        "z": -19,
+        "w": 5,
+        "h": 1,
+        "d": 5,
+        "checkpoint": true
+      },
+      {
+        "x": 8,
+        "y": 5.8,
+        "z": -31,
+        "w": 4,
+        "h": 1,
+        "d": 4,
+        "checkpoint": true
+      },
+      {
+        "x": 0,
+        "y": 8,
+        "z": -43,
+        "w": 9,
+        "h": 1,
+        "d": 9,
+        "checkpoint": true,
+        "finish": true
+      }
+    ]
+  },
+  "Lava Rush": {
+    "spawn": [
+      0,
+      1,
+      0
+    ],
+    "platforms": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 9,
+        "h": 1,
+        "d": 9,
+        "checkpoint": true
+      },
+      {
+        "x": 0,
+        "y": 1.4,
+        "z": -13,
+        "w": 4,
+        "h": 1,
+        "d": 4,
+        "checkpoint": true
+      },
+      {
+        "x": -6,
+        "y": 2.8,
+        "z": -25,
+        "w": 4,
+        "h": 1,
+        "d": 4,
+        "checkpoint": true
+      },
+      {
+        "x": 6,
+        "y": 4.2,
+        "z": -37,
+        "w": 4,
+        "h": 1,
+        "d": 4,
+        "checkpoint": true
+      },
+      {
+        "x": 0,
+        "y": 6.2,
+        "z": -50,
+        "w": 9,
+        "h": 1,
+        "d": 9,
+        "checkpoint": true,
+        "finish": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+UPLOAD ORDER TO GITHUB
+
+1. package.json
+2. index.html
+3. vite.config.js
+4. README.md
+5. DEPLOYMENT_STEPS.txt
+6. public/
+7. src/
+8. server/
+
+DO NOT UPLOAD:
+- node_modules
+- dist
+- .vite
+
+DEPLOY BACKEND FIRST
+
+Render:
+Root Directory: server
+Build Command: npm install
+Start Command: npm start
+
+Then copy the live backend URL.
+
+CONNECT FRONTEND
+
+Open:
+src/config.js
+
+Replace:
+http://localhost:3001
+
+With your backend URL, for example:
+https://jumpverse-server.onrender.com
+
+DEPLOY FRONTEND
+
+Use Vercel.
+Connect the GitHub repo.
+Deploy the main/root folder.
+
+Then your friends can open your Vercel link, create usernames, share friend codes, add each other, and join the same arena.
